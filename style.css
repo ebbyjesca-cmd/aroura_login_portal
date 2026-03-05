@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: boarder-box;
+}
+/*background and color theory*/
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    overflow: hidden;
+
+    background: linear-gradient(
+    135deg,
+    blue,
+    cyan,
+    green
+    );
+
+    background-size: 400% 400%;
+    animation: aurora 12s ease infinite;
+}
+@keyframes aurora{
+    0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+}
